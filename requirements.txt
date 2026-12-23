@@ -1,7 +1,7 @@
 # Medical Agent — inherits EduAgent pinned stack, adds medical deps
 fastapi==0.117.1
 uvicorn[standard]==0.32.1
-python-multipart==0.0.20
+python-multipart==0.0.31
 sqlalchemy[asyncio]==2.0.36
 asyncpg==0.30.0
 # 评测 04 P1-5：备份归档 AES-256-GCM 加解密（backend/core/backup_crypto.py）
