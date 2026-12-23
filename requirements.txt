@@ -18,7 +18,7 @@ pydantic==2.11.4
 pydantic-settings==2.11.0
 langchain==1.2.10
 langchain-core==1.2.16
-langgraph==1.0.9
+langgraph==1.0.10rc1
 langgraph-prebuilt==1.0.8
 FlagEmbedding==1.2.10
 sentence-transformers==3.3.1
