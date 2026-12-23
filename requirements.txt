@@ -13,7 +13,7 @@ pymilvus==2.4.9
 # 固定到 3.x 末位版本，与 environs 的实际兼容范围一致。
 marshmallow==3.26.2
 httpx==0.28.1
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 pydantic==2.11.4
 pydantic-settings==2.11.0
 langchain==1.2.10
