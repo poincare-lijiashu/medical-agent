@@ -21,7 +21,7 @@ langchain-core==1.2.16
 langgraph==1.0.9
 langgraph-prebuilt==1.0.8
 FlagEmbedding==1.2.10
-sentence-transformers==3.3.1
+sentence-transformers==5.6.0
 # torch 不固化（按 docs/DEPLOY.md「部署矩阵」按机器形态二选一安装）：
 # GPU 服务器: pip install torch --index-url https://download.pytorch.org/whl/cu121
 # CPU 服务器: pip install torch --index-url https://download.pytorch.org/whl/cpu
